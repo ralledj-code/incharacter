@@ -13,7 +13,7 @@ STYLE = ("Warm, joyful hand-painted storybook illustration in the look of a 2D a
          "strokes, rounded friendly shapes, cosy Christmas-night colours with warm candle and fairy-light glow and colourful disco sparkles, "
          "gentle shadows, lively, silly and happy, cinematic widescreen composition, made for small children. The characters are always "
          "the same, exactly as in their reference sheets, and nobody else unless asked. No text, no letters, no logos, no brand names, "
-         "no borders. Nothing scary, nothing gross beyond a silly cartoon puff of fart cloud.")
+         "no borders, no white frame or paper edge: the painting fills the whole picture edge to edge. Nothing scary, nothing gross beyond a silly cartoon puff of fart cloud.")
 CAST = {
  NI: "Nisse Nille, the little party host: a small hand-knitted Christmas nisse doll come alive: a red knitted suit with fluffy white trim, a black knitted belt with a square yellow buckle, a floppy red knitted hat, a round pale cream felt face with two tiny black dot eyes and a short stringy white yarn beard, long thin grey felt arms, big grey-brown felt boots with red-and-grey striped knitted socks; cheeky, proud and very happy",
  TO: "the big gnome: a tall soft Scandinavian Christmas tomte plush come alive, twice as tall as the children: a huge droopy dark-red velvet hat that covers his eyes, a big round pink nose, a long fluffy white beard down to his tummy, a grey wool body, red mittens, long springy coiled legs and huge round red velvet boots; gentle and goofy",
@@ -108,7 +108,7 @@ S_ = [  # (t, in, who, fx, scene, extra)
  (L(57), 'cut', TOYS, ['snow'], Y + "the toy reindeer, the giraffe and the baby dragon sliding on their bellies through the snow" + ONLY, {}),
  (L(58), 'flash', [NI] + KIDS + [TO] + TOYS, ['sparks'], Y + "HERO: a big group jump in the snowy yard: everyone in the air cheering, lanterns laughing" + ONLY, {'shake': 0.2}),
  (L(59), 'cut', None, None, None, {'img': L(14)}),
- (L(59, 4.2), 'fade', [NI], ['snow'], A + "the end: the attic quiet again, the children asleep in a pile of cushions in the corner, Nisse Nille sitting back on his candy box, one eye winking" + ', exactly Nisse Nille and the four sleeping children', {}),
+ (L(59, 4.2), 'fade', [NI] + KIDS, ['snow'], A + "the end: the attic quiet again, Ida, Bo, Sofie and little Anton (exactly as in their sheets) asleep in a pile of cushions in the corner, Nisse Nille sitting back on his candy box, one eye winking" + ', exactly Nisse Nille and these four sleeping children', {}),
 ]
 MOVES = [([0, 0, 0.04], [0, 0, 0.16]), ([-0.04, 0, 0.05], [0.04, 0, 0.1]), ([0, 0, 0.18], [0, 0, 0.05]), ([0.04, 0.02, 0.02], [-0.03, 0, 0.1]), ([0, 0.03, 0.02], [0, 0, 0.14])]
 shots = []

@@ -1,32 +1,27 @@
 {
- "name": "batches/lampozr2y71z7hxm9lwhnztneslpfu5dli7t",
- "model": "gemini-3-pro-image",
- "submitted": "2026-12-07T20:04:26.809Z",
+ "name": "batches/3c7jcq2x0dgnpfl263gmzml8sa5fe2b81pzr",
+ "model": "gemini-3.1-flash-image",
+ "submitted": "2026-12-07T20:09:36.770Z",
  "jobs": [
   {
-   "key": "shot:n03",
-   "id": "n03",
-   "out": "painted/96-nisse/raw/n03.png"
+   "key": "shot:n11",
+   "id": "n11",
+   "out": "painted/96-nisse/raw/n11.png"
   },
   {
-   "key": "shot:n24",
-   "id": "n24",
-   "out": "painted/96-nisse/raw/n24.png"
+   "key": "shot:n42",
+   "id": "n42",
+   "out": "painted/96-nisse/raw/n42.png"
   },
   {
-   "key": "shot:n45",
-   "id": "n45",
-   "out": "painted/96-nisse/raw/n45.png"
+   "key": "shot:n54",
+   "id": "n54",
+   "out": "painted/96-nisse/raw/n54.png"
   },
   {
-   "key": "shot:n55",
-   "id": "n55",
-   "out": "painted/96-nisse/raw/n55.png"
-  },
-  {
-   "key": "shot:n63",
-   "id": "n63",
-   "out": "painted/96-nisse/raw/n63.png"
+   "key": "shot:n65",
+   "id": "n65",
+   "out": "painted/96-nisse/raw/n65.png"
   }
  ]
 }
