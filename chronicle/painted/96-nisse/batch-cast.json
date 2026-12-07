@@ -1,0 +1,37 @@
+{
+ "name": "batches/sga0egx00vk6a6408712rcbrcnme7duj8duk",
+ "model": "gemini-3.1-flash-image",
+ "submitted": "2026-12-07T20:01:28.999Z",
+ "jobs": [
+  {
+   "key": "cast:nille",
+   "id": "nille",
+   "out": "painted/96-nisse/cast/nille.jpg",
+   "jpeg": true
+  },
+  {
+   "key": "cast:tomte",
+   "id": "tomte",
+   "out": "painted/96-nisse/cast/tomte.jpg",
+   "jpeg": true
+  },
+  {
+   "key": "cast:reindeer",
+   "id": "reindeer",
+   "out": "painted/96-nisse/cast/reindeer.jpg",
+   "jpeg": true
+  },
+  {
+   "key": "cast:giraffe",
+   "id": "giraffe",
+   "out": "painted/96-nisse/cast/giraffe.jpg",
+   "jpeg": true
+  },
+  {
+   "key": "cast:dragon",
+   "id": "dragon",
+   "out": "painted/96-nisse/cast/dragon.jpg",
+   "jpeg": true
+  }
+ ]
+}

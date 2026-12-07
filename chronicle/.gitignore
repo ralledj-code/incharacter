@@ -1,3 +1,4 @@
 node_modules
 painted/*/raw/
 painted/*/batch-*.done.json
+painted/*/cast/ref-*

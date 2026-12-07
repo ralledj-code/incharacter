@@ -1,0 +1,31 @@
+{
+ "name": "batches/nw1ktq3cq374cryyu0sjbray0j0baveueb1l",
+ "model": "gemini-3.1-flash-image",
+ "submitted": "2026-12-07T20:00:59.099Z",
+ "jobs": [
+  {
+   "key": "cast:ida",
+   "id": "ida",
+   "out": "painted/96-nisse/cast/ida.jpg",
+   "jpeg": true
+  },
+  {
+   "key": "cast:bo",
+   "id": "bo",
+   "out": "painted/96-nisse/cast/bo.jpg",
+   "jpeg": true
+  },
+  {
+   "key": "cast:sofie",
+   "id": "sofie",
+   "out": "painted/96-nisse/cast/sofie.jpg",
+   "jpeg": true
+  },
+  {
+   "key": "cast:anton",
+   "id": "anton",
+   "out": "painted/96-nisse/cast/anton.jpg",
+   "jpeg": true
+  }
+ ]
+}
