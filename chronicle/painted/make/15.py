@@ -19,8 +19,8 @@ LU, A, C, V, DR, W, BA, DO, SV, PR = 'lucien', 'arthas', 'cedric', 'valerys', 'd
 B14 = json.load(open('painted/14-hunt-valerys.json'))['cast']; T = json.load(open('painted/14-tyrs-price.json'))['cast']; B11 = json.load(open('painted/11-hunger-grows.json'))['cast']
 CAST = {k: B14[k] for k in (LU, A, C, V, DR, W, BA)}
 CAST[DO] = T[DO]; CAST[SV] = B11[SV]
-CAST[PR] = ("the traitor priestess (High Priestess Errit): a tall gaunt woman in a black hooded priestess robe edged with tarnished gold "
-            "sun thread, a pale cold sharp face, cruel calm eyes, wielding two curved half-moon blades that glow a sickly pale white")
+CAST[PR] = ("a servant of Baphomet: a tall gaunt woman in a black hooded robe stitched with dark red goat-horn sigils, a pale cold sharp face, "
+            "cruel calm eyes, a small horned iron pendant at her throat, wielding two curved half-moon blades that glow a sickly pale white")
 LUC = "Lucien Vale (long blond hair, pointed ears, burgundy coat) "
 NE = "Nerrissa (the drow woman: dark purple-grey skin, long white hair) "
 ONLY = ", exactly these people and no one else"
@@ -73,11 +73,11 @@ S_ = [  # (t, in, who, fx, scene, extra)
  (L(23), 'cut', [SV], ['ash'], "Severin's face forming in a swirling yellow sulphur cloud, long silver-white hair, mint-green eyes, whispering" + ONLY, {}),
  (L(24), 'cut', [LU, DR], ['ash'], SUL + LUC + "turning to look at " + NE + ", horror in his eyes" + ONLY, {}),
  # verse 5: Nerrissa
- (L(25), 'cut', [DR], ['ash'], SUL + "close-up of " + NE + "looking at Lucien, understanding, a single tear running slowly down her cheek" + ONLY, {}),
- (L(26), 'cut', [LU, DR], ['ash'], SUL + "HERO: " + LUC + "and " + NE + "close together, his ritual dagger glowing dark between them, her hand resting on his, her eyes closing (no blood, no wound shown)" + ONLY, {'grade': 'cold'}),
+ (L(25), 'cut', [DR], ['ash'], SUL + "close-up of " + NE + "looking at Lucien, understanding and forgiving, a single tear running slowly down her cheek" + ONLY, {}),
+ (L(26), 'cut', [LU, DR], ['ash'], SUL + "HERO: dramatic and heartbreaking: " + LUC + "and " + NE + "pressed close, foreheads almost touching, his ritual dagger glowing dark between them, her hand closing over his on the hilt as if she lets him, a single tear running down Lucien's cheek, her eyes closing (no blood, no wound shown)" + ONLY, {'grade': 'cold'}),
  (L(27), 'cut', [DR], ['fireflies'], SUL + NE + "lying still, a soft warm light rising out of her like a last ember and drifting away into the dark" + ONLY, {}),
- (L(28), 'cut', [LU, DR], ['ash'], SUL + LUC + "kneeling, holding " + NE + "limp in his arms, head bowed" + ONLY, {}),
- (L(29), 'cut', [LU], ['ash'], SUL + "close-up of " + LUC + "looking up, tears on his face, jaw set" + ONLY, {}),
+ (L(28), 'cut', [LU, DR], ['ash'], SUL + "HERO: " + LUC + "on his knees holding " + NE + "limp in his arms, his face twisted with grief, a tear falling from his cheek onto hers" + ONLY, {}),
+ (L(29), 'cut', [LU], ['ash'], SUL + "extreme close-up of " + LUC + "'s face, one tear running down his cheek, eyes red, jaw set against the grief" + ONLY, {}),
  (L(30), 'fade', [DR], ['fireflies'], "close-up of " + NE + "'s still face, peaceful, white hair spread on dark stone, a faint warm glow" + ONLY, {}),
  # instrumental: Baphomet into Dolkan
  (181.5, 'fade', [SV], ['ash'], SUL + "HERO: Severin standing in the sulphur, palms thrust out, green magic exploding from her hands" + ONLY, {}),
@@ -103,6 +103,7 @@ S_ = [  # (t, in, who, fx, scene, extra)
  (L(43), 'cut', [LU], ['sparks'], SUL + LUC + "standing tall, free, the dagger quiet in his hand, light around him, the sulphur clearing" + ONLY, {}),
  (L(44), 'flash', [], ['dust'], GREAT + "the cavern ceiling breaking apart, huge rocks falling" + NP, {'shake': 0.5}),
  (L(45), 'cut', [A, C, V, W], ['dust'], GREAT + "Arthas, Cedric with their father Valerys and Wittan the deep gnome running through falling rock" + ONLY, {'shake': 0.3}),
+ (L(45, 1.8), 'cut', [DR], ['dust'], GREAT + NE + "lying still and peaceful on the cave floor, left behind, white hair spread out, rocks and dust falling all around her" + ONLY, {'shake': 0.2}),
  (L(46), 'cut', None, None, None, {'img': L(42)}),
  (L(47), 'cut', None, None, None, {'img': L(20)}),
  (277.0, 'cut', [BA], ['embers'], VEIL + "the burning yellow eye of Baphomet far below in the abyss, shrinking into darkness" + ONLY, {}),

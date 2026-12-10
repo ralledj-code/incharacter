@@ -1,0 +1,52 @@
+{
+ "name": "batches/or0pnn768jiz09qsdaks09g7rq1vk75jx17c",
+ "model": "gemini-3-pro-image",
+ "submitted": "2026-12-10T22:43:40.857Z",
+ "jobs": [
+  {
+   "key": "shot:s08",
+   "id": "s08",
+   "out": "painted/15-no-chains/raw/s08.png"
+  },
+  {
+   "key": "shot:s19",
+   "id": "s19",
+   "out": "painted/15-no-chains/raw/s19.png"
+  },
+  {
+   "key": "shot:s23",
+   "id": "s23",
+   "out": "painted/15-no-chains/raw/s23.png"
+  },
+  {
+   "key": "shot:s27",
+   "id": "s27",
+   "out": "painted/15-no-chains/raw/s27.png"
+  },
+  {
+   "key": "shot:s37",
+   "id": "s37",
+   "out": "painted/15-no-chains/raw/s37.png"
+  },
+  {
+   "key": "shot:s39",
+   "id": "s39",
+   "out": "painted/15-no-chains/raw/s39.png"
+  },
+  {
+   "key": "shot:s42",
+   "id": "s42",
+   "out": "painted/15-no-chains/raw/s42.png"
+  },
+  {
+   "key": "shot:s48",
+   "id": "s48",
+   "out": "painted/15-no-chains/raw/s48.png"
+  },
+  {
+   "key": "shot:s55",
+   "id": "s55",
+   "out": "painted/15-no-chains/raw/s55.png"
+  }
+ ]
+}
