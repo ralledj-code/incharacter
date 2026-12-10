@@ -117,7 +117,7 @@ S_ = [  # (t, in, who, fx, scene, extra)
  (L(53), 'cut', [LU], ['fireflies'], "dawn, " + LUC + "alone, holding a single small glowing amber mushroom in his palm, the light from the deep" + ONLY, {}),
  (L(53, 4.8), 'fade', [DR], ['fireflies'], MEM + NE + "smiling in warm ember light, a memory" + ONLY, {}),
  (L(54), 'fade', [BA], ['ash'], VEIL + "total darkness, one burning eye of Baphomet closing for the last time" + ONLY, {'grade': 'cold'}),
- (L(54, 7.0), 'fade', [LU], ['fireflies'], "dawn over Alaron, " + LUC + "walking away along a hill path into the light, small and alone" + ONLY, {}),
+ (L(54, 7.0), 'fade', [LU], ['fireflies'], "dawn over Alaron, " + LUC + "seen from behind, walking away alone along an empty hill path into the light, small in a wide empty landscape, no other people anywhere" + ONLY, {}),
  (334.0, 'black', [], [], "dawn sky over the hills of Alaron, empty" + NP, {}),
 ]
 MOVES = [([0, 0, 0.04], [0, 0, 0.2]), ([-0.04, 0, 0.05], [0.04, 0, 0.12]), ([0, 0, 0.22], [0, 0, 0.05]), ([0.05, 0.02, 0.02], [-0.04, 0, 0.12]), ([0, 0.04, 0.02], [0, 0, 0.18]), ([0.03, 0, 0.08], [-0.03, 0, 0.16])]
@@ -135,7 +135,7 @@ for s in shots:
     if 'img' in s:
         o = [x for x in shots if abs(x['t'] - snap(s['img'], 'cut')) < 0.3 and 'img' not in x][0]; s['img'] = o['id']; s['who'] = o['who']; s['fx'] = o['fx']
 ts = [s['t'] for s in shots]; assert all(a < b for a, b in zip(ts, ts[1:])), [(a['id'], b['id']) for a, b in zip(shots, shots[1:]) if a['t'] >= b['t']]
-board = {'id': 'no-chains', 'live': False, 'cover': 's57', 'style': json.load(open('painted/14-hunt-valerys.json'))['style'], 'cast': CAST, 'shots': shots}
+board = {'id': 'no-chains', 'live': True, 'cover': 's57', 'style': json.load(open('painted/14-hunt-valerys.json'))['style'], 'cast': CAST, 'shots': shots}
 out = json.dumps({k: v for k, v in board.items() if k != 'shots'}, ensure_ascii=False, indent=2)[:-2] + ',\n  "shots": [\n' + ',\n'.join('    ' + json.dumps(s, ensure_ascii=False) for s in shots) + '\n  ]\n}\n'
 json.loads(out); open('painted/15-no-chains.json', 'w').write(out)
 # the level module
