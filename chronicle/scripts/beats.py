@@ -3,7 +3,10 @@
 # Output: { bpm, beats: [s...], bars: [s...] (every 4th beat, phase picked by onset strength), hits: [s...] (strongest onsets) }
 import sys, json
 import numpy as np
-from faster_whisper.audio import decode_audio
+import subprocess
+def decode_audio(path, sampling_rate):  # ffmpeg directly (faster_whisper's PyAV decoder broke on newer av)
+    raw = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', path, '-ac', '1', '-ar', str(sampling_rate), '-f', 'f32le', '-'], capture_output=True, check=True).stdout
+    return np.frombuffer(raw, np.float32)
 
 SR, HOP, NFFT = 16000, 256, 1024
 a = decode_audio(sys.argv[1], sampling_rate=SR)
