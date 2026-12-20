@@ -1,0 +1,11 @@
+Instrumental score for a dark fantasy video game intro cinematic, exactly 2 minutes 16 seconds long. No vocals, no choir words, no spoken voice.
+Style: dark noir orchestral, like a modern AAA game trailer: low strings (cellos, basses), a lonely solo cello or viola theme, muted brass, soft piano notes, a slow heartbeat-like low drum pulse, distant bells, subtle rain-like textures. Key: D minor. Tempo about 70 BPM. It must stay quiet and sparse under a narrator's voice for most of its length, leaving space for speech.
+Timeline:
+0:00-0:22 Opening: a cold low drone and distant bell over a rainy night city, a lonely cello motif enters. Mysterious, sparse.
+0:22-0:44 A slightly warmer passage with soft piano: nostalgia for a lost job, bittersweet.
+0:44-1:00 Tension rises: pizzicato low strings, muted brass stabs, a greedy, menacing feel.
+1:00-1:20 Danger and horror: dissonant string clusters, a sudden hit at 1:00, a heartbeat drum, unsettling.
+1:20-1:40 Bleak and sick: sustained low strings, a slow sinister motif, sparse.
+1:40-2:01 Resolve and defiance: the pulse grows, strings build steadily, a determined walk into the rain.
+2:01-2:10 Hush: drop to a soft dark drone under quiet studio cards.
+2:10-2:16 A big swelling crescendo of full orchestra and low brass landing on one huge final low hit at 2:11, then ringing out and ending cleanly on the title at 2:16.

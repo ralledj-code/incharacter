@@ -1,0 +1,362 @@
+[
+ {
+  "n": 1,
+  "t0": 0.0,
+  "dur": 11,
+  "take": "t1",
+  "vo": 1.5,
+  "cuts": [
+   {
+    "id": "a01",
+    "a": 0,
+    "b": 3.2,
+    "motion": "slow aerial push over the rainy rooftops toward the castle, rain falling, banners stirring, fog drifting over the harbour"
+   },
+   {
+    "id": "a02",
+    "a": 3.2,
+    "b": 7.0,
+    "motion": "camera glides down the wet street at walking height, the carriage rolls past, hooded people hurry through the rain, lanterns sway"
+   },
+   {
+    "id": "a03",
+    "a": 7.0,
+    "b": 9.0,
+    "motion": "the fat ringed hand drops one more gold coin onto the heavy pan, the scale tips and settles, candle flickers"
+   },
+   {
+    "id": "a04",
+    "a": 9.0,
+    "b": 11,
+    "motion": "slow tilt up to the castle, banners whip in the wind, a flash of lightning"
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "t0": 11.0,
+  "dur": 11,
+  "take": "t1",
+  "vo": 11.5,
+  "cuts": [
+   {
+    "id": "b01",
+    "a": 0,
+    "b": 2.5,
+    "motion": "rain falls past the warm windows, the sign sways a little, slow push toward the door"
+   },
+   {
+    "id": "b02",
+    "a": 2.5,
+    "b": 5.0,
+    "motion": "the press arm comes down with a thump, Maren and the old pressman laugh together, sheets sway on the strings"
+   },
+   {
+    "id": "b03",
+    "a": 5.0,
+    "b": 7.0,
+    "motion": "her ink-stained hands peel the fresh sheet off the press bed"
+   },
+   {
+    "id": "b04",
+    "a": 7.0,
+    "b": 11,
+    "motion": "Maren lifts the sheet into the lantern light and grins, slow push in"
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "t0": 22.0,
+  "dur": 10,
+  "take": "t1",
+  "vo": 22.5,
+  "cuts": [
+   {
+    "id": "c01",
+    "a": 0,
+    "b": 3.5,
+    "motion": "candle flame flickers, rain runs down the window, slow push in over the ledgers"
+   },
+   {
+    "id": "c02",
+    "a": 3.5,
+    "b": 6.0,
+    "motion": "Maren leans in over the ledgers, eyes narrowing, her pencil moving"
+   },
+   {
+    "id": "c03",
+    "a": 6.0,
+    "b": 10,
+    "motion": "the pencil circles the entry hard and the paper tears"
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "t0": 32.0,
+  "dur": 12,
+  "take": "t1",
+  "vo": 32.5,
+  "cuts": [
+   {
+    "id": "d02",
+    "a": 0,
+    "b": 2.8,
+    "motion": "the two enforcers heave the printing press out through the door into the rain, papers fall"
+   },
+   {
+    "id": "d01",
+    "a": 2.8,
+    "b": 5.6,
+    "motion": "Aldraik strides in laughing with his arms wide, his enforcers behind him"
+   },
+   {
+    "id": "d03",
+    "a": 5.6,
+    "b": 8.0,
+    "motion": "the fat ringed hand tosses the coin purse onto the counter, coins spill and roll"
+   },
+   {
+    "id": "d04",
+    "a": 8.0,
+    "b": 12,
+    "motion": "the shop sign crashes onto the cobbles in a burst of dust and splinters, Maren stands still, fists clenched"
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "t0": 44.0,
+  "dur": 8,
+  "take": "t2",
+  "vo": 44.5,
+  "cuts": [
+   {
+    "id": "e01",
+    "a": 0,
+    "b": 2.6,
+    "motion": "the ringed hand pushes the pages into the stove, flames lick up"
+   },
+   {
+    "id": "e02",
+    "a": 2.6,
+    "b": 5.0,
+    "motion": "the paper curls and blackens, embers float up, slow motion"
+   },
+   {
+    "id": "e03",
+    "a": 5.0,
+    "b": 8,
+    "motion": "Aldraik watches the fire, the orange light flickering on his smug face, he smiles"
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "t0": 52.0,
+  "dur": 10,
+  "take": "t1",
+  "vo": 52.5,
+  "cuts": [
+   {
+    "id": "f01",
+    "a": 0,
+    "b": 2.2,
+    "motion": "Maren walks down the alley with her lantern and glances back over her shoulder, rain falling"
+   },
+   {
+    "id": "f02",
+    "a": 2.2,
+    "b": 3.6,
+    "motion": "the dark faceless shape lunges out of the shadows, fast"
+   },
+   {
+    "id": "f03",
+    "a": 3.6,
+    "b": 6.0,
+    "motion": "Maren slams back against the wall and cries out, shoving the shadow away, the lantern falls"
+   },
+   {
+    "id": "f04",
+    "a": 6.0,
+    "b": 10,
+    "motion": "the dropped lantern rolls slowly on the wet cobbles, its light swinging across the puddles, then settles"
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "t0": 62.0,
+  "dur": 8,
+  "take": "t1",
+  "vo": 62.5,
+  "cuts": [
+   {
+    "id": "g01",
+    "a": 0,
+    "b": 2.0,
+    "motion": "the dark veins pulse slowly around the bite, candle flickers"
+   },
+   {
+    "id": "g02",
+    "a": 2.0,
+    "b": 4.6,
+    "motion": "the black glove slides over the wounded hand, hiding the veins"
+   },
+   {
+    "id": "g03",
+    "a": 4.6,
+    "b": 8,
+    "motion": "Maren flexes the gloved fingers once and stares at them, grim"
+   }
+  ]
+ },
+ {
+  "n": 8,
+  "t0": 70.0,
+  "dur": 13,
+  "take": "t0",
+  "vo": 70.5,
+  "cuts": [
+   {
+    "id": "h01",
+    "a": 0,
+    "b": 3.3,
+    "motion": "guards with torches shove the bitten through the gate into the mud, rain hissing on the torches"
+   },
+   {
+    "id": "h02",
+    "a": 3.3,
+    "b": 5.7,
+    "motion": "the heavy gate slams shut behind the kneeling man, the torchlight gap vanishes"
+   },
+   {
+    "id": "h03",
+    "a": 5.7,
+    "b": 8.2,
+    "motion": "on the far hill the hunched figure slowly turns its head toward the city, rain sweeping across"
+   },
+   {
+    "id": "h04",
+    "a": 8.2,
+    "b": 13,
+    "motion": "the pig-faced beast-man breathes steam and snarls, slow push in on its human eyes"
+   }
+  ]
+ },
+ {
+  "n": 9,
+  "t0": 83.0,
+  "dur": 8,
+  "take": "t1",
+  "vo": 83.5,
+  "cuts": [
+   {
+    "id": "i01",
+    "a": 0,
+    "b": 1.8,
+    "motion": "slow push into the gaudy hall, chandelier glittering"
+   },
+   {
+    "id": "i02",
+    "a": 1.8,
+    "b": 3.4,
+    "motion": "the fat fingers turn the little vial in the light, the pale liquid glints"
+   },
+   {
+    "id": "i03",
+    "a": 3.4,
+    "b": 8,
+    "motion": "Aldraik grins wider behind the vial, slow push in"
+   }
+  ]
+ },
+ {
+  "n": 10,
+  "t0": 91.0,
+  "dur": 10,
+  "take": "t0",
+  "vo": 91.5,
+  "cuts": [
+   {
+    "id": "j02",
+    "a": 0,
+    "b": 2.4,
+    "motion": "her fingers count the few coins one by one on the crate"
+   },
+   {
+    "id": "j01",
+    "a": 2.4,
+    "b": 5.0,
+    "motion": "Maren sits hunched on the bed edge, rain running down the skylight, the candle gutters"
+   },
+   {
+    "id": "j03",
+    "a": 5.0,
+    "b": 10,
+    "motion": "she grips her twitching gloved hand, breathing hard, very slow push in"
+   }
+  ]
+ },
+ {
+  "n": 11,
+  "t0": 101.0,
+  "dur": 10,
+  "take": "t0",
+  "vo": 101.5,
+  "cuts": [
+   {
+    "id": "k01",
+    "a": 0,
+    "b": 2.5,
+    "motion": "the door shakes under three heavy knocks, the shadow under the door shifts"
+   },
+   {
+    "id": "k02",
+    "a": 2.5,
+    "b": 4.6,
+    "motion": "the big enforcer holds out the sealed letter, rain dripping from him"
+   },
+   {
+    "id": "k03",
+    "a": 4.6,
+    "b": 7.0,
+    "motion": "Maren stares at the red seal, her face hardening"
+   },
+   {
+    "id": "k04",
+    "a": 7.0,
+    "b": 10,
+    "motion": "her gloved hand snatches the letter, the lantern light swings"
+   }
+  ]
+ },
+ {
+  "n": 12,
+  "t0": 111.0,
+  "dur": 10,
+  "take": "t2",
+  "vo": 111.5,
+  "cuts": [
+   {
+    "id": "l01",
+    "a": 0,
+    "b": 3.0,
+    "motion": "Maren steps out into the rain and turns up her collar, lantern raised"
+   },
+   {
+    "id": "l02",
+    "a": 3.0,
+    "b": 6.5,
+    "motion": "she walks away up the street toward the castle, the lantern swinging, camera follows from behind"
+   },
+   {
+    "id": "l03",
+    "a": 6.5,
+    "b": 10,
+    "motion": "camera rises high above the street, her small lantern light moving toward the glowing castle, rain falling"
+   }
+  ]
+ }
+]

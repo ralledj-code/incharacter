@@ -1,0 +1,7 @@
+import fs from 'fs';
+const [,, vid, srt] = process.argv;
+const H = { 'x-goog-api-key': process.env.GEMINI_API_KEY, 'content-type': 'application/json' };
+const parts = [{ text: `This is a draft of a 2:16 dark fantasy game intro (Unreal Engine look). A woman narrator (Maren) speaks 12 lines; music underneath; ambient sound; 4 end cards: "crz studios", "in collaboration with Thazud Media", "presents", "ALARON NOIRE". The subtitles (burned in) should match this .srt:\n${fs.readFileSync(srt,'utf8')}\nReview it as a strict editor. List concrete problems with timestamps: (1) any voice other than the narrator (stray speech, mumbling, a male voice) anywhere; (2) narration hard to hear under music or sound, or sound/music too loud; (3) picture glitches: morphing faces, extra limbs, wrong number of hands, text or letters in the picture, sudden jumps; (4) the picture not matching what she says; (5) end cards spelled wrong or the title not landing on the music hit; (6) subtitles out of sync. Then give an overall score 1-10 and the 3 most important fixes. Be concise.` },
+  { inlineData: { mimeType: 'video/mp4', data: fs.readFileSync(vid).toString('base64') } }];
+const r = await fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-pro-preview:generateContent', { method: 'POST', headers: H, body: JSON.stringify({ contents: [{ role: 'user', parts }] }) });
+const j = await r.json(); console.log(j.candidates?.[0]?.content?.parts?.map(p => p.text).join('') || JSON.stringify(j).slice(0, 500));

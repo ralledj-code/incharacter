@@ -1,0 +1,194 @@
+{
+ "10": {
+  "A": {
+   "errors": "None.",
+   "score": 9
+  },
+  "B": {
+   "errors": "None.",
+   "score": 7
+  },
+  "C": {
+   "errors": "None.",
+   "score": 6
+  },
+  "best": "A",
+  "why": "Take A best captures the requested bitter, dry, and tired persona. The slower pacing and deliberate pauses make it sound much more exhausted and fitting for a dark noir setting, whereas B and C are a bit too fast and flat."
+ },
+ "11": {
+  "A": {
+   "errors": "None.",
+   "score": 9
+  },
+  "B": {
+   "errors": "None.",
+   "score": 5
+  },
+  "C": {
+   "errors": "None.",
+   "score": 7
+  },
+  "best": "A",
+  "why": "Take A perfectly captures the bitter, dry, and tired tone requested for the character. The slow, deliberate pacing and exhausted delivery fit the dark noir game intro atmosphere much better than the more energetic Take B or the slightly rushed Take C."
+ },
+ "12": {
+  "A": {
+   "errors": "None",
+   "score": 8
+  },
+  "B": {
+   "errors": "There is a noticeable click/cut-off glitch at the very end of the word 'anyway'.",
+   "score": 6
+  },
+  "C": {
+   "errors": "None",
+   "score": 9
+  },
+  "best": "C",
+  "why": "Take C perfectly captures the dry, exhausted, and bitter noir tone required for the character. The delivery is extremely natural and gritty, and the audio is clean without the cut-off issue present in Take B."
+ },
+ "07": {
+  "A": {
+   "errors": "None",
+   "score": 7
+  },
+  "B": {
+   "errors": "None",
+   "score": 10
+  },
+  "C": {
+   "errors": "None, but the voice is male, which does not fit the character description of a woman.",
+   "score": 2
+  },
+  "best": "B",
+  "why": "Take B perfectly captures the bitter, dry, and tired tone requested in the prompt. Take A is a bit too soft and gentle, while Take C is a male voice, ignoring the character description."
+ },
+ "08": {
+  "A": {
+   "errors": "None.",
+   "score": 9
+  },
+  "B": {
+   "errors": "Loud audio click at 0:07 right before 'Pig-faced'.",
+   "score": 6
+  },
+  "C": {
+   "errors": "None.",
+   "score": 8
+  },
+  "best": "A",
+  "why": "Take A provides a perfectly clean read with no audio glitches. The delivery beautifully captures the bitter, dry, and exhausted persona of Maren, making it the most natural and fitting choice."
+ },
+ "09": {
+  "A": {
+   "errors": "None",
+   "score": 5
+  },
+  "B": {
+   "errors": "None",
+   "score": 9
+  },
+  "C": {
+   "errors": "None",
+   "score": 6
+  },
+  "best": "B",
+  "why": "Take B perfectly captures the requested bitter, dry, and tired tone suitable for a dark noir setting, using a lower pitch and slower, deliberate pacing. Take A is too upbeat and casual, while Take C feels a bit overly dramatic and breathy."
+ },
+ "06": {
+  "A": {
+   "errors": "None",
+   "score": 6
+  },
+  "B": {
+   "errors": "None",
+   "score": 9
+  },
+  "C": {
+   "errors": "None",
+   "score": 7
+  },
+  "best": "B",
+  "why": "Take B provides the most authentic tired, dry, and bitter delivery, perfectly capturing the gritty noir tone without sounding melodramatic."
+ },
+ "03": {
+  "A": {
+   "errors": "none",
+   "score": 8
+  },
+  "B": {
+   "errors": "none",
+   "score": 9
+  },
+  "C": {
+   "errors": "none",
+   "score": 7
+  },
+  "best": "B",
+  "why": "Take B perfectly captures the tired, bitter tone requested. The slight breathiness and sighing quality at the beginning emphasize the character's exhaustion, and the cynical, dry delivery of the final sentence feels very natural for a dark noir setting."
+ },
+ "01": {
+  "A": {
+   "errors": "Missed the period after 'Callidyr', blending it into 'Callidyr rain'.",
+   "score": 6
+  },
+  "B": {
+   "errors": "None. The words and punctuation are accurate.",
+   "score": 9
+  },
+  "C": {
+   "errors": "The voice is male, but the character Maren is specified as a woman.",
+   "score": 2
+  },
+  "best": "B",
+  "why": "Take B follows the script perfectly with the correct pauses. The performance captures the dry, tired, and bitter tone of the female character flawlessly, whereas Take A ignores a period and Take C is completely the wrong gender."
+ },
+ "02": {
+  "A": {
+   "errors": "None.",
+   "score": 7
+  },
+  "B": {
+   "errors": "None.",
+   "score": 9
+  },
+  "C": {
+   "errors": "None.",
+   "score": 6
+  },
+  "best": "B",
+  "why": "Take B perfectly captures the bitter, dry, and tired persona requested. The pacing is deliberate, and the slight weary inflection makes it sound the most natural and emotionally resonant for a noir setting. Take A is a bit too straightforward, while Take C is slightly rushed and lacks the desired exhaustion."
+ },
+ "05": {
+  "A": {
+   "errors": "None, but 'in his' is slurred.",
+   "score": 7
+  },
+  "B": {
+   "errors": "None.",
+   "score": 6
+  },
+  "C": {
+   "errors": "None.",
+   "score": 9
+  },
+  "best": "C",
+  "why": "Take C perfectly captures the tired, bitter, and dry noir tone required for the character. The slower pacing and deliberate pauses give the lines the right emotional weight, whereas Take A is a bit rushed and Take B is too straightforward and plain."
+ },
+ "04": {
+  "A": {
+   "errors": "No missing or wrong words, but the pacing is a bit choppy and the delivery sounds slightly robotic.",
+   "score": 7
+  },
+  "B": {
+   "errors": "None. All words are correct and perfectly pronounced.",
+   "score": 10
+  },
+  "C": {
+   "errors": "Mispronounces 'Ahm' as 'Awanim' or 'Awenem'.",
+   "score": 5
+  },
+  "best": "B",
+  "why": "Take B is the only flawless take. It perfectly nails the bitter, dry, and tired tone requested with incredibly natural pacing and inflection. Take A is slightly too stiff and disconnected, and Take C completely mispronounces the proper noun 'Ahm'."
+ }
+}

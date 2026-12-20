@@ -1,0 +1,279 @@
+{
+ "10": {
+  "take": "t0",
+  "file": "/tmp/claude-0/-home-user-incharacter/4c6fe062-92b2-561a-8920-c5007bb528dc/scratchpad/v5/voice/intro2_10_t0.wav",
+  "phrases": [
+   {
+    "text": "No paper.",
+    "start": 0,
+    "end": 0.9
+   },
+   {
+    "text": "No coin.",
+    "start": 0.9,
+    "end": 1.9
+   },
+   {
+    "text": "And every night the thing under the glove itches a little worse.",
+    "start": 1.9,
+    "end": 5.9
+   }
+  ]
+ },
+ "11": {
+  "take": "t0",
+  "file": "/tmp/claude-0/-home-user-incharacter/4c6fe062-92b2-561a-8920-c5007bb528dc/scratchpad/v5/voice/intro2_11_t0.wav",
+  "phrases": [
+   {
+    "text": "Tonight Aldraik sent for me.",
+    "start": 0,
+    "end": 2.8
+   },
+   {
+    "text": "The fat bastard who burned my story.",
+    "start": 3.2,
+    "end": 5.8
+   }
+  ]
+ },
+ "12": {
+  "take": "t2",
+  "file": "/tmp/claude-0/-home-user-incharacter/4c6fe062-92b2-561a-8920-c5007bb528dc/scratchpad/v5/voice/intro2_12_t2.wav",
+  "phrases": [
+   {
+    "text": "Fuck him.",
+    "start": 0,
+    "end": 0.78
+   },
+   {
+    "text": "I'm going anyway.",
+    "start": 0.78,
+    "end": 2.16
+   }
+  ]
+ },
+ "05": {
+  "take": "t2",
+  "file": "/tmp/claude-0/-home-user-incharacter/4c6fe062-92b2-561a-8920-c5007bb528dc/scratchpad/v5/voice/intro2_05_t2.wav",
+  "phrases": [
+   {
+    "text": "My story went in his stove.",
+    "start": 0,
+    "end": 2.1
+   },
+   {
+    "text": "My job went with it.",
+    "start": 2.1,
+    "end": 4.2
+   }
+  ]
+ },
+ "07": {
+  "take": "t1",
+  "file": "/tmp/claude-0/-home-user-incharacter/4c6fe062-92b2-561a-8920-c5007bb528dc/scratchpad/v5/voice/intro2_07_t1.wav",
+  "phrases": [
+   {
+    "text": "I keep it under a glove.",
+    "start": 0,
+    "end": 1.48
+   },
+   {
+    "text": "Everybody in this city knows what a bite means.",
+    "start": 1.48,
+    "end": 4.4
+   }
+  ]
+ },
+ "04": {
+  "take": "t1",
+  "file": "/tmp/claude-0/-home-user-incharacter/4c6fe062-92b2-561a-8920-c5007bb528dc/scratchpad/v5/voice/intro2_04_t1.wav",
+  "phrases": [
+   {
+    "text": "Then the Ahm started buying the papers.",
+    "start": 0,
+    "end": 2.3
+   },
+   {
+    "text": "And Aldraik,",
+    "start": 2.3,
+    "end": 3.4
+   },
+   {
+    "text": "their banker,",
+    "start": 3.4,
+    "end": 4.1
+   },
+   {
+    "text": "bought ours.",
+    "start": 4.1,
+    "end": 5.1
+   },
+   {
+    "text": "Cheap.",
+    "start": 5.1,
+    "end": 5.9
+   },
+   {
+    "text": "He said paper is always cheap.",
+    "start": 5.9,
+    "end": 8.5
+   }
+  ]
+ },
+ "09": {
+  "take": "t1",
+  "file": "/tmp/claude-0/-home-user-incharacter/4c6fe062-92b2-561a-8920-c5007bb528dc/scratchpad/v5/voice/intro2_09_t1.wav",
+  "phrases": [
+   {
+    "text": "Only one man in Callidyr has the cure.",
+    "start": 0,
+    "end": 2.48
+   },
+   {
+    "text": "Guess who.",
+    "start": 2.68,
+    "end": 4.14
+   }
+  ]
+ },
+ "02": {
+  "take": "t1",
+  "file": "/tmp/claude-0/-home-user-incharacter/4c6fe062-92b2-561a-8920-c5007bb528dc/scratchpad/v5/voice/intro2_02_t1.wav",
+  "phrases": [
+   {
+    "text": "Six years I wrote for the Bell Street Broadsheet.",
+    "start": 0,
+    "end": 3
+   },
+   {
+    "text": "A penny a copy.",
+    "start": 3,
+    "end": 4
+   },
+   {
+    "text": "Ink under my nails,",
+    "start": 4,
+    "end": 6
+   },
+   {
+    "text": "my name on the wall.",
+    "start": 6,
+    "end": 8
+   }
+  ]
+ },
+ "06": {
+  "take": "t1",
+  "file": "/tmp/claude-0/-home-user-incharacter/4c6fe062-92b2-561a-8920-c5007bb528dc/scratchpad/v5/voice/intro2_06_t1.wav",
+  "phrases": [
+   {
+    "text": "Three weeks later something bit me in an alley off Tanner's Row.",
+    "start": 0,
+    "end": 2.48
+   },
+   {
+    "text": "I never saw its face.",
+    "start": 2.9,
+    "end": 4.4
+   },
+   {
+    "text": "Just teeth.",
+    "start": 5.46,
+    "end": 6.56
+   }
+  ]
+ },
+ "08": {
+  "take": "t0",
+  "file": "/tmp/claude-0/-home-user-incharacter/4c6fe062-92b2-561a-8920-c5007bb528dc/scratchpad/v5/voice/intro2_08_t0.wav",
+  "phrases": [
+   {
+    "text": "The bitten get thrown out past the walls.",
+    "start": 0,
+    "end": 2.8
+   },
+   {
+    "text": "The ones who don't get the cure turn.",
+    "start": 2.8,
+    "end": 5.2
+   },
+   {
+    "text": "Into things.",
+    "start": 5.2,
+    "end": 6.6
+   },
+   {
+    "text": "Pig-faced,",
+    "start": 6.6,
+    "end": 7.8
+   },
+   {
+    "text": "starving,",
+    "start": 7.8,
+    "end": 8.8
+   },
+   {
+    "text": "mad.",
+    "start": 8.8,
+    "end": 10
+   }
+  ]
+ },
+ "03": {
+  "take": "t1",
+  "file": "/tmp/claude-0/-home-user-incharacter/4c6fe062-92b2-561a-8920-c5007bb528dc/scratchpad/v5/voice/intro2_03_t1.wav",
+  "phrases": [
+   {
+    "text": "I was writing about who really owns this city.",
+    "start": 0,
+    "end": 2.92
+   },
+   {
+    "text": "Whose ledgers.",
+    "start": 3.12,
+    "end": 4.08
+   },
+   {
+    "text": "Whose debts.",
+    "start": 4.46,
+    "end": 5.28
+   },
+   {
+    "text": "Whose fucking money.",
+    "start": 5.84,
+    "end": 7.52
+   }
+  ]
+ },
+ "01": {
+  "take": "t1",
+  "file": "/tmp/claude-0/-home-user-incharacter/4c6fe062-92b2-561a-8920-c5007bb528dc/scratchpad/v5/voice/intro2_01_t1.wav",
+  "phrases": [
+   {
+    "text": "Callidyr.",
+    "start": 0,
+    "end": 1.1
+   },
+   {
+    "text": "Rain,",
+    "start": 1.1,
+    "end": 1.8
+   },
+   {
+    "text": "rich men and rot.",
+    "start": 1.8,
+    "end": 3.5
+   },
+   {
+    "text": "Everything here has a price,",
+    "start": 3.5,
+    "end": 5.6
+   },
+   {
+    "text": "and somebody fat is always holding the scales.",
+    "start": 5.6,
+    "end": 8.5
+   }
+  ]
+ }
+}
