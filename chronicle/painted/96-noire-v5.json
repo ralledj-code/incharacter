@@ -5,6 +5,7 @@
  "cast": {
   "maren": "Maren Holt, a human woman in her thirties, shoulder-length wavy dark brown hair, sharp tired hazel eyes, strong brows, a worn brown leather coat with a high collar and teal lining over a dark laced bodice, dark trousers and boots, and a black leather glove on her LEFT hand only (her RIGHT hand is bare skin, no glove). Rendered as a realistic Unreal Engine 5 3D game character model with real skin, hair and leather detail, not a painting or illustration",
   "aldraik": "Aldraik, a short, very fat human man in his fifties, completely bald, a big waxed grey moustache and short grey beard, a loud greedy grin, a black and gold brocade coat over a teal waistcoat, a huge grey fur collar, a heavy gold chain with a green gem, gold rings with green stones on every fat finger",
+  "maren_bare": "Maren Holt before the bite: a human woman in her thirties, shoulder-length wavy dark brown hair, sharp tired hazel eyes, strong brows, a worn brown leather coat with a high collar and teal lining over a dark laced bodice, dark trousers and boots; NO gloves, both hands bare skin. Rendered as a realistic Unreal Engine 5 3D game character model",
   "pressman": "an old pressman in his sixties, stooped and wiry, white stubble, round spectacles, a leather apron black with ink, rolled shirt sleeves",
   "enforcer": "a big burly human enforcer in his forties, shaved head, a broken nose, a crimson tabard with a plain gold coin emblem over chainmail, leather gloves"
  },
@@ -43,7 +44,7 @@
    "id": "b02",
    "section": 2,
    "who": [
-    "maren",
+    "maren_bare",
     "pressman"
    ],
    "scene": "inside the cramped print shop at night: a big wooden printing press, sheets of a penny broadsheet drying on strings overhead, lantern and candle light; Maren, sleeves rolled up, ink on her fingers, laughs with the old pressman beside the press. Exactly these two people"
@@ -52,17 +53,17 @@
    "id": "b03",
    "section": 2,
    "who": [
-    "maren"
+    "maren_bare"
    ],
-   "scene": "close-up: Maren's ink-stained hands peeling a fresh printed sheet off the press bed, the sheet shows only blurred grey columns (no readable letters), lantern light, ink glistening"
+   "scene": "close-up: Maren's ink-stained hands peeling a fresh printed sheet off the press bed, the sheet shows only blurred grey columns (no readable letters), lantern light, ink glistening, her bare ink-stained fingers, no gloves"
   },
   {
    "id": "b04",
    "section": 2,
    "who": [
-    "maren"
+    "maren_bare"
    ],
-   "scene": "medium close-up: Maren holds a fresh broadsheet up to the lantern light and grins, proud, ink smudge on her cheek, sheets hanging behind her"
+   "scene": "medium close-up: Maren holds a fresh broadsheet up to the lantern light and grins, proud, ink smudge on her cheek, blank sheets hanging behind her; no writing anywhere, no letters, no words; her hands are bare, no gloves"
   },
   {
    "id": "c01",
@@ -74,15 +75,15 @@
    "id": "c02",
    "section": 3,
    "who": [
-    "maren"
+    "maren_bare"
    ],
-   "scene": "close-up of Maren bent over the ledgers at the desk, candlelight on her face from below, intense and focused, a pencil in her right hand, her left hand bare (before the bite: no glove)"
+   "scene": "close-up of Maren bent over the ledgers at the desk, candlelight on her face from below, intense and focused, a pencil in her right hand, BOTH hands bare skin, no gloves at all (this is before the bite)"
   },
   {
    "id": "c03",
    "section": 3,
    "who": [],
-   "scene": "extreme close-up: a pencil circles a scribbled entry in a ledger so hard the paper tears, the handwriting is illegible scribbles (no readable letters), candlelight, a woman's bare fingers"
+   "scene": "extreme close-up: a pencil circles a scribbled entry in a ledger so hard the paper tears, the handwriting is illegible scribbles (no readable letters), candlelight, a woman's bare fingers with ink stains, no glove"
   },
   {
    "id": "d01",
@@ -113,7 +114,7 @@
    "id": "d04",
    "section": 4,
    "who": [
-    "maren"
+    "maren_bare"
    ],
    "scene": "day, outside the print shop in light rain: the wooden quill-emblem shop sign crashes onto the cobbles in a burst of dust and splinters; Maren stands behind it in the doorway, fists clenched, jaw tight, both hands bare"
   },
@@ -127,7 +128,7 @@
    "id": "e02",
    "section": 5,
    "who": [],
-   "scene": "macro close-up: paper pages curling and blackening in roaring flames, embers rising, handwriting dissolving (illegible), dark background No people at all."
+   "scene": "macro close-up INSIDE the open door of the black iron stove: loose handwritten paper pages curling and blackening in roaring flames on the coals, embers rising, handwriting dissolving (illegible), the iron stove door frame around the edges No people at all."
   },
   {
    "id": "e03",
@@ -141,7 +142,7 @@
    "id": "f01",
    "section": 6,
    "who": [
-    "maren"
+    "maren_bare"
    ],
    "scene": "night, a narrow rain-soaked alley between tall timber houses, Maren walks alone with a lantern, glancing back over her shoulder, both hands bare, fog at the far end"
   },
@@ -155,7 +156,7 @@
    "id": "f03",
    "section": 6,
    "who": [
-    "maren"
+    "maren_bare"
    ],
    "scene": "night: Maren thrown back against a wet brick wall in the alley, crying out, her left hand raised to fend off a dark faceless shadow whose teeth are on her hand, her lantern falling"
   },
@@ -201,7 +202,7 @@
    "id": "h03",
    "section": 8,
    "who": [],
-   "scene": "night, rain: far off on a dark bare hill beyond the city walls, a hunched pig-faced beast-man silhouetted against the storm clouds, watching, the city lights small below"
+   "scene": "night, rain: seen from just outside the city wall, looking out over empty muddy fields: far off on top of a dark bare hill stands one hunched pig-faced beast-man, a small still silhouette against the storm clouds, watching; no other people anywhere"
   },
   {
    "id": "h04",
@@ -242,8 +243,10 @@
   {
    "id": "j02",
    "section": 10,
-   "who": [],
-   "scene": "close-up: a few copper and silver coins counted out on an upturned wooden crate by a woman's bare right hand, candlelight; that is all the money there is"
+   "who": [
+    "maren"
+   ],
+   "scene": "close-up inside the bare attic: only hands, no face: a woman's bare right hand counts a few copper and silver coins on an upturned wooden crate, her black-gloved left hand resting beside them, brown leather coat sleeves, one candle; that is all the money there is"
   },
   {
    "id": "j03",
@@ -257,7 +260,7 @@
    "id": "k01",
    "section": 11,
    "who": [],
-   "scene": "night, inside the dark attic looking at its plain wooden door, warm lantern light under the door and the shadow of a big man's feet, the door shaking from a heavy knock No people at all."
+   "scene": "night, inside the dark empty attic looking at its CLOSED plain wooden door, warm lantern light in the gap under the door with two dark shadows of someone's feet standing OUTSIDE it, the door rattling from a heavy knock No people at all."
   },
   {
    "id": "k02",
@@ -278,8 +281,10 @@
   {
    "id": "k04",
    "section": 11,
-   "who": [],
-   "scene": "close-up: a black-gloved left hand snatches a folded letter with a red wax seal out of a big man's leather-gloved hand, lantern light, rain"
+   "who": [
+    "enforcer"
+   ],
+   "scene": "close-up at the attic door at night: a black-gloved woman's left hand snatches a folded letter with a red wax seal out of the big enforcer's leather-gloved hand, his crimson tabard and chainmail behind, lantern light, rain"
   },
   {
    "id": "l01",

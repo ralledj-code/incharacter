@@ -19,6 +19,9 @@ CAST = {
   'aldraik': "Aldraik, a short, very fat human man in his fifties, completely bald, a big waxed grey moustache and short grey beard, "
              "a loud greedy grin, a black and gold brocade coat over a teal waistcoat, a huge grey fur collar, a heavy gold chain "
              "with a green gem, gold rings with green stones on every fat finger",
+  'maren_bare': "Maren Holt before the bite: a human woman in her thirties, shoulder-length wavy dark brown hair, sharp tired hazel eyes, "
+                "strong brows, a worn brown leather coat with a high collar and teal lining over a dark laced bodice, dark trousers and "
+                "boots; NO gloves, both hands bare skin. Rendered as a realistic Unreal Engine 5 3D game character model",
   'pressman': "an old pressman in his sixties, stooped and wiry, white stubble, round spectacles, a leather apron black with ink, "
               "rolled shirt sleeves",
   'enforcer': "a big burly human enforcer in his forties, shaved head, a broken nose, a crimson tabard with a plain gold coin "
@@ -41,20 +44,20 @@ SECTIONS = [
  (2, 't1', 11, [
   ('b01', [], "night, the front of a small print shop on a narrow rainy street, warm light in its small-paned windows, a hanging "
               "wooden shop sign with a carved quill emblem (no letters), puddles reflecting the light" + NOPEOPLE),
-  ('b02', ['maren', 'pressman'], "inside the cramped print shop at night: a big wooden printing press, sheets of a penny "
+  ('b02', ['maren_bare', 'pressman'], "inside the cramped print shop at night: a big wooden printing press, sheets of a penny "
               "broadsheet drying on strings overhead, lantern and candle light; Maren, sleeves rolled up, ink on her fingers, laughs "
               "with the old pressman beside the press. Exactly these two people"),
-  ('b03', ['maren'], "close-up: Maren's ink-stained hands peeling a fresh printed sheet off the press bed, the sheet shows only "
-              "blurred grey columns (no readable letters), lantern light, ink glistening"),
-  ('b04', ['maren'], "medium close-up: Maren holds a fresh broadsheet up to the lantern light and grins, proud, ink smudge on her "
-              "cheek, sheets hanging behind her")]),
+  ('b03', ['maren_bare'], "close-up: Maren's ink-stained hands peeling a fresh printed sheet off the press bed, the sheet shows only "
+              "blurred grey columns (no readable letters), lantern light, ink glistening, her bare ink-stained fingers, no gloves"),
+  ('b04', ['maren_bare'], "medium close-up: Maren holds a fresh broadsheet up to the lantern light and grins, proud, ink smudge on her "
+              "cheek, blank sheets hanging behind her; no writing anywhere, no letters, no words; her hands are bare, no gloves")]),
  (3, 't1', 10, [
   ('c01', [], "night, a small desk covered in stolen leather ledgers and debt notes with red wax seals, a single candle, rain "
               "running down a small window, an inkwell and a pencil" + NOPEOPLE),
-  ('c02', ['maren'], "close-up of Maren bent over the ledgers at the desk, candlelight on her face from below, intense and "
-              "focused, a pencil in her right hand, her left hand bare (before the bite: no glove)"),
+  ('c02', ['maren_bare'], "close-up of Maren bent over the ledgers at the desk, candlelight on her face from below, intense and "
+              "focused, a pencil in her right hand, BOTH hands bare skin, no gloves at all (this is before the bite)"),
   ('c03', [], "extreme close-up: a pencil circles a scribbled entry in a ledger so hard the paper tears, the handwriting is "
-              "illegible scribbles (no readable letters), candlelight, a woman's bare fingers")]),
+              "illegible scribbles (no readable letters), candlelight, a woman's bare fingers with ink stains, no glove")]),
  (4, 't1', 12, [
   ('d01', ['aldraik', 'enforcer'], "day, grey light through the print shop windows: Aldraik strides in laughing, arms wide, "
               "with two big enforcers in crimson tabards behind him; the printing press and hanging sheets around them"),
@@ -62,21 +65,21 @@ SECTIONS = [
               "into the rainy street, straining, papers falling"),
   ('d03', ['aldraik'], "close-up, day: Aldraik's fat ringed hand tosses a small leather coin purse onto the shop counter, a few "
               "coins spill out, his grinning face behind it"),
-  ('d04', ['maren'], "day, outside the print shop in light rain: the wooden quill-emblem shop sign crashes onto the cobbles in a "
+  ('d04', ['maren_bare'], "day, outside the print shop in light rain: the wooden quill-emblem shop sign crashes onto the cobbles in a "
               "burst of dust and splinters; Maren stands behind it in the doorway, fists clenched, jaw tight, both hands bare")]),
  (5, 't2', 8, [
   ('e01', [], "close-up: a black iron stove with its door open, a fat hand with gold rings feeding a stack of handwritten pages "
               "and a broadsheet proof into the flames; only the hand is visible"),
-  ('e02', [], "macro close-up: paper pages curling and blackening in roaring flames, embers rising, handwriting dissolving "
-              "(illegible), dark background" + NOPEOPLE),
+  ('e02', [], "macro close-up INSIDE the open door of the black iron stove: loose handwritten paper pages curling and blackening in roaring "
+              "flames on the coals, embers rising, handwriting dissolving (illegible), the iron stove door frame around the edges" + NOPEOPLE),
   ('e03', ['aldraik'], "close-up: Aldraik's smug face lit orange from below by the open stove, he watches the pages burn and "
               "smiles, dark gilded room behind")]),
  (6, 't1', 10, [
-  ('f01', ['maren'], "night, a narrow rain-soaked alley between tall timber houses, Maren walks alone with a lantern, glancing "
+  ('f01', ['maren_bare'], "night, a narrow rain-soaked alley between tall timber houses, Maren walks alone with a lantern, glancing "
               "back over her shoulder, both hands bare, fog at the far end"),
   ('f02', [], "night, the same narrow alley: a tall dark shape with no visible face lunges out of the shadows, only a ragged "
               "silhouette and a glint of teeth, rain lit by a lantern"),
-  ('f03', ['maren'], "night: Maren thrown back against a wet brick wall in the alley, crying out, her left hand raised to fend "
+  ('f03', ['maren_bare'], "night: Maren thrown back against a wet brick wall in the alley, crying out, her left hand raised to fend "
               "off a dark faceless shadow whose teeth are on her hand, her lantern falling"),
   ('f04', [], "night, close to the ground: a dropped lantern lies on its side on wet cobbles, its light spilling across rain "
               "puddles and a few dark drops of blood" + NOPEOPLE)]),
@@ -92,8 +95,8 @@ SECTIONS = [
               "women (adults) out through a heavy wooden gate into the mud, the high stone wall looming"),
   ('h02', [], "night, rain: a gaunt bitten man in rags on his knees in the mud outside the walls, the heavy gate slamming shut "
               "behind him, torchlight through the gap"),
-  ('h03', [], "night, rain: far off on a dark bare hill beyond the city walls, a hunched pig-faced beast-man silhouetted against "
-              "the storm clouds, watching, the city lights small below"),
+  ('h03', [], "night, rain: seen from just outside the city wall, looking out over empty muddy fields: far off on top of a dark bare hill stands "
+              "one hunched pig-faced beast-man, a small still silhouette against the storm clouds, watching; no other people anywhere"),
   ('h04', [], "close-up at night in the rain: a starving, mad beast-man with a pig's snout, small tusks, matted bristles and "
               "human eyes, in torn rags, breathing steam, lit by distant torchlight")]),
  (9, 't1', 8, [
@@ -106,19 +109,19 @@ SECTIONS = [
  (10, 't0', 10, [
   ('j01', ['maren'], "night, a bare attic room, rain on a small skylight, one candle: Maren sits on the edge of a narrow bed, "
               "hunched, her black-gloved left hand in her lap, wide shot"),
-  ('j02', [], "close-up: a few copper and silver coins counted out on an upturned wooden crate by a woman's bare right hand, "
-              "candlelight; that is all the money there is"),
+  ('j02', ['maren'], "close-up inside the bare attic: only hands, no face: a woman's bare right hand counts a few copper and silver coins on an "
+              "upturned wooden crate, her black-gloved left hand resting beside them, brown leather coat sleeves, one candle; that is all the money there is"),
   ('j03', ['maren'], "close-up: Maren grips her twitching black-gloved left hand with her bare right hand, sweat on her face, "
               "breathing hard, candlelight guttering")]),
  (11, 't0', 10, [
-  ('k01', [], "night, inside the dark attic looking at its plain wooden door, warm lantern light under the door and the shadow of "
-              "a big man's feet, the door shaking from a heavy knock" + NOPEOPLE),
+  ('k01', [], "night, inside the dark empty attic looking at its CLOSED plain wooden door, warm lantern light in the gap under "
+              "the door with two dark shadows of someone's feet standing OUTSIDE it, the door rattling from a heavy knock" + NOPEOPLE),
   ('k02', ['enforcer'], "night, on narrow rainy wooden stairs outside an attic door: a big enforcer in a crimson tabard holds out a "
               "folded letter sealed with red wax (a plain gold coin emblem in the wax, no letters), rain dripping off him"),
   ('k03', ['maren'], "night: Maren in the half-open attic doorway with a lantern in her bare right hand, staring down at a red wax "
               "seal on a letter held out to her, wary, her face half in shadow"),
-  ('k04', [], "close-up: a black-gloved left hand snatches a folded letter with a red wax seal out of a big man's leather-gloved "
-              "hand, lantern light, rain")]),
+  ('k04', ['enforcer'], "close-up at the attic door at night: a black-gloved woman's left hand snatches a folded letter with a red wax seal out "
+              "of the big enforcer's leather-gloved hand, his crimson tabard and chainmail behind, lantern light, rain")]),
  (12, 't2', 10, [
   ('l01', ['maren'], "night: Maren steps out of a doorway into the rain-soaked street, coat collar turned up, lantern raised in "
               "her bare right hand, black-gloved left hand clenched, determined"),
