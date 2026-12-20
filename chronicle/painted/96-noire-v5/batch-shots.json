@@ -1,0 +1,217 @@
+{
+ "name": "batches/eyasuhv2m764p7ewqo7xue7yga0zz372ggsd",
+ "model": "gemini-3-pro-image",
+ "submitted": "2026-12-20T08:22:08.939Z",
+ "jobs": [
+  {
+   "key": "shot:a01",
+   "id": "a01",
+   "out": "painted/96-noire-v5/raw/a01.png"
+  },
+  {
+   "key": "shot:a02",
+   "id": "a02",
+   "out": "painted/96-noire-v5/raw/a02.png"
+  },
+  {
+   "key": "shot:a03",
+   "id": "a03",
+   "out": "painted/96-noire-v5/raw/a03.png"
+  },
+  {
+   "key": "shot:a04",
+   "id": "a04",
+   "out": "painted/96-noire-v5/raw/a04.png"
+  },
+  {
+   "key": "shot:b01",
+   "id": "b01",
+   "out": "painted/96-noire-v5/raw/b01.png"
+  },
+  {
+   "key": "shot:b02",
+   "id": "b02",
+   "out": "painted/96-noire-v5/raw/b02.png"
+  },
+  {
+   "key": "shot:b03",
+   "id": "b03",
+   "out": "painted/96-noire-v5/raw/b03.png"
+  },
+  {
+   "key": "shot:b04",
+   "id": "b04",
+   "out": "painted/96-noire-v5/raw/b04.png"
+  },
+  {
+   "key": "shot:c01",
+   "id": "c01",
+   "out": "painted/96-noire-v5/raw/c01.png"
+  },
+  {
+   "key": "shot:c02",
+   "id": "c02",
+   "out": "painted/96-noire-v5/raw/c02.png"
+  },
+  {
+   "key": "shot:c03",
+   "id": "c03",
+   "out": "painted/96-noire-v5/raw/c03.png"
+  },
+  {
+   "key": "shot:d01",
+   "id": "d01",
+   "out": "painted/96-noire-v5/raw/d01.png"
+  },
+  {
+   "key": "shot:d02",
+   "id": "d02",
+   "out": "painted/96-noire-v5/raw/d02.png"
+  },
+  {
+   "key": "shot:d03",
+   "id": "d03",
+   "out": "painted/96-noire-v5/raw/d03.png"
+  },
+  {
+   "key": "shot:d04",
+   "id": "d04",
+   "out": "painted/96-noire-v5/raw/d04.png"
+  },
+  {
+   "key": "shot:e01",
+   "id": "e01",
+   "out": "painted/96-noire-v5/raw/e01.png"
+  },
+  {
+   "key": "shot:e02",
+   "id": "e02",
+   "out": "painted/96-noire-v5/raw/e02.png"
+  },
+  {
+   "key": "shot:e03",
+   "id": "e03",
+   "out": "painted/96-noire-v5/raw/e03.png"
+  },
+  {
+   "key": "shot:f01",
+   "id": "f01",
+   "out": "painted/96-noire-v5/raw/f01.png"
+  },
+  {
+   "key": "shot:f02",
+   "id": "f02",
+   "out": "painted/96-noire-v5/raw/f02.png"
+  },
+  {
+   "key": "shot:f03",
+   "id": "f03",
+   "out": "painted/96-noire-v5/raw/f03.png"
+  },
+  {
+   "key": "shot:f04",
+   "id": "f04",
+   "out": "painted/96-noire-v5/raw/f04.png"
+  },
+  {
+   "key": "shot:g01",
+   "id": "g01",
+   "out": "painted/96-noire-v5/raw/g01.png"
+  },
+  {
+   "key": "shot:g02",
+   "id": "g02",
+   "out": "painted/96-noire-v5/raw/g02.png"
+  },
+  {
+   "key": "shot:g03",
+   "id": "g03",
+   "out": "painted/96-noire-v5/raw/g03.png"
+  },
+  {
+   "key": "shot:h01",
+   "id": "h01",
+   "out": "painted/96-noire-v5/raw/h01.png"
+  },
+  {
+   "key": "shot:h02",
+   "id": "h02",
+   "out": "painted/96-noire-v5/raw/h02.png"
+  },
+  {
+   "key": "shot:h03",
+   "id": "h03",
+   "out": "painted/96-noire-v5/raw/h03.png"
+  },
+  {
+   "key": "shot:h04",
+   "id": "h04",
+   "out": "painted/96-noire-v5/raw/h04.png"
+  },
+  {
+   "key": "shot:i01",
+   "id": "i01",
+   "out": "painted/96-noire-v5/raw/i01.png"
+  },
+  {
+   "key": "shot:i02",
+   "id": "i02",
+   "out": "painted/96-noire-v5/raw/i02.png"
+  },
+  {
+   "key": "shot:i03",
+   "id": "i03",
+   "out": "painted/96-noire-v5/raw/i03.png"
+  },
+  {
+   "key": "shot:j01",
+   "id": "j01",
+   "out": "painted/96-noire-v5/raw/j01.png"
+  },
+  {
+   "key": "shot:j02",
+   "id": "j02",
+   "out": "painted/96-noire-v5/raw/j02.png"
+  },
+  {
+   "key": "shot:j03",
+   "id": "j03",
+   "out": "painted/96-noire-v5/raw/j03.png"
+  },
+  {
+   "key": "shot:k01",
+   "id": "k01",
+   "out": "painted/96-noire-v5/raw/k01.png"
+  },
+  {
+   "key": "shot:k02",
+   "id": "k02",
+   "out": "painted/96-noire-v5/raw/k02.png"
+  },
+  {
+   "key": "shot:k03",
+   "id": "k03",
+   "out": "painted/96-noire-v5/raw/k03.png"
+  },
+  {
+   "key": "shot:k04",
+   "id": "k04",
+   "out": "painted/96-noire-v5/raw/k04.png"
+  },
+  {
+   "key": "shot:l01",
+   "id": "l01",
+   "out": "painted/96-noire-v5/raw/l01.png"
+  },
+  {
+   "key": "shot:l02",
+   "id": "l02",
+   "out": "painted/96-noire-v5/raw/l02.png"
+  },
+  {
+   "key": "shot:l03",
+   "id": "l03",
+   "out": "painted/96-noire-v5/raw/l03.png"
+  }
+ ]
+}
